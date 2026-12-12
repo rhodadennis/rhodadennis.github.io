@@ -1,0 +1,222 @@
+---
+layout: null
+permalink: /soa-exams-2027/
+title: "SOA Exams 2027"
+sitemap: true
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOA ASA exams 2027</title>
+<meta name="claude:search" content="A colour-coded 2027 wall calendar of Society of Actuaries ASA exam windows: P, FM, SRM, FAM, PA, ALTAM and ASTAM. Twelve month grids shade each testing day in its exam's colour, with filter chips, paper-and-pencil days, registration deadlines and a year-at-a-glance timeline. Also called an actuarial exam schedule or exam planner.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f2f2f2);--mut:light-dark(#666,#9a9a9a);--line:light-dark(#e3e3e3,#2a2a2a);--soft:light-dark(#f4f4f4,#1a1a1a);--red:#e4002b;
+--P:#1d5fd6;--FM:#e4002b;--SRM:#f2a20c;--FAM:#169443;--PA:#7a3fe0;--ALTAM:#0a8fa8;--ASTAM:#d8277f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-family:Archivo,system-ui,sans-serif;font-weight:800;font-stretch:112%;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,5vw,52px)}h2{font-size:clamp(24px,3vw,32px)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{border-top:10px solid var(--ink)}
+.top{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:end;justify-content:space-between}
+.sub{color:var(--mut);margin:10px 0 0;max-width:62ch}
+.next{display:grid;gap:2px;padding-left:16px;border-left:4px solid var(--red)}
+.next b{font-size:20px}.next span{color:var(--mut);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.chip{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 14px;border:2px solid var(--c);border-radius:999px;background:var(--c);color:var(--t,#fff);cursor:pointer;font-weight:600}
+.chip small{font-weight:400;opacity:.85;font-size:13px}
+.chip[aria-pressed=false]{background:transparent;color:var(--ink);opacity:.55}
+.chip.k{--c:var(--ink);background:transparent;color:var(--ink)}
+.chip.k[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.key{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:14px;font-size:14px;color:var(--mut)}
+.key i{display:inline-block;width:18px;height:18px;vertical-align:-4px;margin-right:6px;border-radius:4px}
+.key .pp{background:var(--soft);position:relative}.key .pp::after{content:"";position:absolute;right:3px;top:3px;width:6px;height:6px;border-radius:50%;background:var(--ink)}
+.key .dl{border:2px dashed var(--ink)}
+</style>
+<header class="band">
+ <div class="wrap">
+  <div class="top">
+   <div>
+    <h1>SOA ASA exam calendar 2027</h1>
+    <p class="sub">Every computer-based testing window for the seven ASA exams, shaded day by day. Tap any shaded day for the exam, format and registration deadline.</p>
+   </div>
+   <div class="next" id="next"></div>
+  </div>
+  <div class="chips" id="chips"></div>
+  <div class="key">
+   <span><i class="pp"></i>Paper-and-pencil sitting (select centres)</span>
+   <span><i class="dl"></i>Registration deadline</span>
+  </div>
+ </div>
+</header>
+
+<style>
+.cal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:28px 24px;padding-top:0}
+.mo h3{margin:0 0 8px;font-size:18px;font-weight:800;font-stretch:112%;border-bottom:3px solid var(--ink);padding-bottom:4px;display:flex;justify-content:space-between;align-items:baseline}
+.mo h3 small{font-weight:400;font-stretch:100%;font-size:13px;color:var(--mut)}
+.g{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}
+.g .w{font-size:13px;color:var(--mut);text-align:center;padding-bottom:2px}
+.d{position:relative;aspect-ratio:1;display:grid;place-items:center;font-size:14px;border-radius:5px;border:0;padding:0;background:transparent;cursor:default}
+.d.x{cursor:pointer;font-weight:600}
+.d.dl{outline:2px dashed var(--dc);outline-offset:-2px;cursor:pointer}
+.d.pp::after{content:"";position:absolute;right:3px;top:3px;width:6px;height:6px;border-radius:50%;background:currentColor}
+.d.wk{color:var(--mut)}
+.d.on{box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--ink)}
+.info{position:sticky;bottom:0;z-index:2;background:var(--ink);color:var(--bg);padding:14px max(5vw,16px);display:none}
+.info.show{display:block}
+.info .wrap{display:flex;gap:16px;align-items:start;justify-content:space-between}
+.info p{margin:2px 0}.info b{font-size:18px}
+.info button{background:none;border:2px solid var(--bg);color:var(--bg);border-radius:6px;min-width:44px;min-height:44px;cursor:pointer;flex:none}
+.tag{display:inline-block;padding:0 8px;border-radius:4px;font-weight:600;margin-right:6px}
+</style>
+<main class="band" style="padding-top:8px">
+ <div class="wrap cal" id="cal"></div>
+</main>
+<div class="info" id="info" role="status" aria-live="polite"><div class="wrap"><div id="infoTxt"></div><button id="close" aria-label="Close">✕</button></div></div>
+
+<style>
+.year{border-top:10px solid var(--ink)}
+.tl{margin-top:24px;display:grid;gap:10px}
+.row{display:grid;grid-template-columns:72px minmax(0,1fr);gap:12px;align-items:center}
+.row b{font-size:15px}
+.track{position:relative;height:30px;background:var(--soft);border-radius:4px}
+.bar{position:absolute;top:0;bottom:0;border-radius:4px;min-width:6px}
+.months{display:grid;grid-template-columns:72px minmax(0,1fr);gap:12px;font-size:13px;color:var(--mut)}
+.months div{display:grid;grid-template-columns:repeat(12,minmax(0,1fr))}
+.months span{border-left:1px solid var(--line);padding-left:3px;overflow:hidden}
+.tw{overflow-x:auto;margin-top:36px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;font-size:13px;color:var(--mut);font-weight:600;border-bottom:3px solid var(--ink);padding:6px 10px 6px 0}
+td{border-bottom:1px solid var(--line);padding:9px 10px 9px 0;vertical-align:top}
+tr.past td{color:var(--mut)}
+.note{color:var(--mut);font-size:14px;margin-top:20px;max-width:75ch}
+.note a{color:inherit}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<section class="band year">
+ <div class="wrap">
+  <h2>Year at a glance</h2>
+  <div class="tl" id="tl"></div>
+  <div class="tw">
+   <table class="stack">
+    <thead><tr><th>Exam</th><th>Testing window</th><th>Format</th><th>Register by</th></tr></thead>
+    <tbody id="list"></tbody>
+   </table>
+  </div>
+  <p class="note">Source: Society of Actuaries exam schedule (<a href="https://www.soa.org/education/exam-schedule">soa.org/education/exam-schedule</a>), checked 12 December 2026. Deadlines close at 11:59 PM US Eastern; the SOA lists the March Exam P deadline as 11:59 AM. All exams are computer-based at Prometric centres; paper-and-pencil is offered only on the first day of some windows at select centres. ATPA, the FAP modules, APC and VEE credits aren't on the dated schedule, so they aren't shown. Dates can change: confirm on the SOA site before registering.</p>
+ </div>
+</section>
+
+<script>
+{
+const EX=[
+ {k:'P',n:'Probability',t:'#fff'},
+ {k:'FM',n:'Financial Mathematics',t:'#fff'},
+ {k:'SRM',n:'Statistics for Risk Modeling',t:'#111'},
+ {k:'FAM',n:'Fundamentals of Actuarial Mathematics',t:'#fff'},
+ {k:'PA',n:'Predictive Analytics',t:'#fff'},
+ {k:'ALTAM',n:'Advanced Long-Term Actuarial Mathematics',t:'#fff'},
+ {k:'ASTAM',n:'Advanced Short-Term Actuarial Mathematics',t:'#fff'}];
+const C=Object.fromEntries(EX.map(e=>[e.k,e]));
+// [exam, start, end, paper-and-pencil day or '', deadline]  (dates as M-D in 2027 unless year given)
+const RAW=[
+ ['SRM','1-5','1-11','1-5','2026-12-8'],
+ ['P','1-14','1-25','1-14','2026-12-15'],
+ ['FM','2-4','2-15','2-4','1-5'],
+ ['FAM','2-18','2-24','2-18','1-19'],
+ ['P','3-1','3-12','','2-2'],
+ ['FM','4-1','4-12','','3-2'],
+ ['PA','4-13','4-16','','3-16'],
+ ['ALTAM','4-20','4-20','','3-22'],
+ ['ASTAM','4-21','4-21','','3-22'],
+ ['P','5-7','5-18','5-7','4-6'],
+ ['SRM','5-21','5-27','5-21','4-20'],
+ ['FM','6-10','6-21','6-10','5-11'],
+ ['P','7-1','7-12','','6-1'],
+ ['FAM','7-13','7-19','7-13','6-15'],
+ ['FM','8-5','8-16','','7-6'],
+ ['SRM','9-7','9-13','9-7','8-10'],
+ ['P','9-16','9-27','9-16','8-17'],
+ ['FM','10-1','10-12','10-1','8-31'],
+ ['PA','10-12','10-15','','9-14'],
+ ['ALTAM','10-19','10-19','','9-20'],
+ ['ASTAM','10-20','10-20','','9-20'],
+ ['FAM','10-22','10-28','10-22','9-21'],
+ ['P','11-3','11-14','','10-5'],
+ ['FM','12-2','12-13','','11-2']];
+const D=s=>{const p=s.split('-').map(Number);return p.length===3?new Date(p[0],p[1]-1,p[2]):new Date(2027,p[0]-1,p[1])};
+const key=d=>d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();
+const MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const fmt=(d,y)=>d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',...(y?{year:'numeric'}:{})});
+const S=RAW.map(([k,a,b,p,dl])=>({k,a:D(a),b:D(b),p:p?D(p):null,dl:D(dl)}));
+let on=new Set(EX.map(e=>e.k)),showDl=true,sel=null;
+try{const s=JSON.parse(localStorage.getItem('soa27')||'null');if(s){on=new Set(s.on);showDl=s.dl}}catch(e){}
+const save=()=>{try{localStorage.setItem('soa27',JSON.stringify({on:[...on],dl:showDl}))}catch(e){}};
+
+// index days
+const days={};
+const add=(d,o)=>{(days[key(d)]??=[]).push(o)};
+S.forEach(s=>{for(let d=new Date(s.a);d<=s.b;d.setDate(d.getDate()+1))add(d,{t:'x',s});add(s.dl,{t:'dl',s})});
+
+const chips=document.getElementById('chips');
+const drawChips=()=>{chips.innerHTML=EX.map(e=>`<button class="chip" id="c-${e.k}" data-k="${e.k}" aria-pressed="${on.has(e.k)}" style="--c:var(--${e.k});--t:${e.t}">${e.k} <small>${e.n}</small></button>`).join('')+`<button class="chip k" id="c-dl" data-k="dl" aria-pressed="${showDl}">Deadlines</button>`};
+chips.addEventListener('click',ev=>{const b=ev.target.closest('.chip');if(!b)return;const k=b.dataset.k;if(k==='dl')showDl=!showDl;else on.has(k)?on.delete(k):on.add(k);save();render()});
+
+const cal=document.getElementById('cal');
+const drawCal=()=>{
+ cal.innerHTML=MON.map((m,mi)=>{
+  const first=new Date(2027,mi,1),n=new Date(2027,mi+1,0).getDate(),off=(first.getDay()+6)%7;
+  const cnt=new Set(S.filter(s=>on.has(s.k)&&(s.a.getMonth()===mi||s.b.getMonth()===mi)).map(s=>s.k));
+  let h=`<section class="mo"><h3>${m}<small>${[...cnt].join(' · ')}</small></h3><div class="g">`+['M','T','W','T','F','S','S'].map(w=>`<span class="w">${w}</span>`).join('')+'<span></span>'.repeat(off);
+  for(let d=1;d<=n;d++){
+   const dt=new Date(2027,mi,d),it=(days[key(dt)]||[]).filter(o=>on.has(o.s.k)),x=it.filter(o=>o.t==='x'),dl=showDl?it.filter(o=>o.t==='dl'):[];
+   const cs=[...new Set(x.map(o=>o.s.k))];
+   let st='',cl='d';
+   if(cs.length===1)st=`background:var(--${cs[0]});color:${C[cs[0]].t};`;
+   if(cs.length>1)st=`background:linear-gradient(135deg,var(--${cs[0]}) 50%,var(--${cs[1]}) 50%);color:#fff;`;
+   if(cs.length)cl+=' x';else if(dt.getDay()%6===0)cl+=' wk';
+   if(x.some(o=>o.s.p&&+o.s.p===+dt))cl+=' pp';
+   if(dl.length){cl+=' dl';st+=`--dc:var(--${dl[0].s.k});`}
+   const k=key(dt);if(sel===k)cl+=' on';
+   const lab=fmt(dt)+(cs.length?': Exam '+cs.join(' and '):'')+(dl.length?', deadline':'');
+   h+=(cs.length||dl.length)?`<button class="${cl}" style="${st}" data-d="${k}" aria-label="${lab}">${d}</button>`:`<span class="${cl}">${d}</span>`;
+  }
+  return h+'</div></section>'}).join('');
+};
+const info=document.getElementById('info'),infoTxt=document.getElementById('infoTxt');
+cal.addEventListener('click',ev=>{const b=ev.target.closest('button[data-d]');if(!b)return;sel=b.dataset.d;const it=days[sel].filter(o=>on.has(o.s.k)&&(o.t==='x'||showDl));const dt=D(sel);
+ infoTxt.innerHTML=`<b>${fmt(dt,1)}</b>`+it.map(o=>{const e=C[o.s.k],tag=`<span class="tag" style="background:var(--${e.k});color:${e.t}">${e.k}</span>`;
+  return o.t==='x'?`<p>${tag}${e.n} — window ${fmt(o.s.a)} to ${fmt(o.s.b)}${o.s.p&&+o.s.p===+dt?' · paper-and-pencil sitting today':''} · register by ${fmt(o.s.dl,1)}</p>`:`<p>${tag}Registration deadline for the ${MON[o.s.a.getMonth()]} ${e.k} window (11:59 PM ET)</p>`}).join('');
+ info.classList.add('show');drawCal()});
+document.getElementById('close').addEventListener('click',()=>{info.classList.remove('show');sel=null;drawCal()});
+
+const drawTl=()=>{
+ const y0=new Date(2027,0,1),span=365*864e5,pct=d=>(d-y0)/span*100;
+ document.getElementById('tl').innerHTML=`<div class="months"><span></span><div>${MON.map(m=>`<span>${m.slice(0,3)}</span>`).join('')}</div></div>`+EX.filter(e=>on.has(e.k)).map(e=>`<div class="row"><b>${e.k}</b><div class="track">${S.filter(s=>s.k===e.k).map(s=>`<div class="bar" title="${fmt(s.a)} – ${fmt(s.b)}" style="left:${pct(s.a)}%;width:${pct(new Date(+s.b+864e5))-pct(s.a)}%;background:var(--${e.k})"></div>`).join('')}</div></div>`).join('');
+ const now=new Date();now.setHours(0,0,0,0);
+ document.getElementById('list').innerHTML=S.filter(s=>on.has(s.k)).map(s=>{const e=C[s.k];return `<tr class="${s.b<now?'past':''}"><td><span class="tag" style="background:var(--${e.k});color:${e.t}">${e.k}</span>${e.n}</td><td>${+s.a===+s.b?fmt(s.a):fmt(s.a)+' – '+fmt(s.b)}</td><td>CBT${s.p?'; paper-and-pencil '+fmt(s.p):''}</td><td>${fmt(s.dl,1)}${s.dl<now?' (closed)':''}</td></tr>`}).join('');
+ const nx=S.filter(s=>s.dl>=now).sort((a,b)=>a.dl-b.dl)[0];
+ document.getElementById('next').innerHTML=nx?`<span>Next registration deadline</span><b>Exam ${nx.k} · ${fmt(nx.dl,1)}</b><span>for the ${fmt(nx.a)} – ${fmt(nx.b)} window</span>`:'';
+};
+const render=()=>{drawChips();drawCal();drawTl()};
+render();
+}
+</script>
+</body>
+</html>
